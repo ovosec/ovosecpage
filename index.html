@@ -67,6 +67,38 @@
 		})();
 	</script>
 
+  <style id="ovosec-nav-overflow-fix">
+@media (min-width: 992px) {
+  .main-nav > .container {
+    max-width: min(1320px, 96vw) !important;
+  }
+  .main-nav .navbar-nav {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    row-gap: 4px !important;
+  }
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    font-size: 13px !important;
+  }
+  .main-nav .navbar-nav .btn {
+    white-space: nowrap !important;
+    font-size: 12.5px !important;
+    padding: 6px 12px !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+    font-size: 12px !important;
+  }
+  .main-nav .navbar-brand img {
+    max-height: 32px !important;
+  }
+}
+</style>
 </head>
 
 <body class="body-wrapper" data-spy="scroll" data-target=".privacy-nav">
@@ -117,7 +149,7 @@
 							data-target="#allModalCenter" href="#"><i class="ti-world"></i> English</a>
 					</li>
 					<li class="nav-item">
-						<a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="#" id="nav_loginWebSize"><i
+						<a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="https://shop.ovobese.com/lzgnb/#/login" id="nav_loginWebSize"><i
 								class="ti-user"></i> LOGIN / REGISTER</a>
 					</li>
 				</ul>
@@ -541,25 +573,25 @@
 							</a>
 						</li>
 						<li class="list-inline-item">
-							<a href="#" class="btn btn-primary btn-lg" id="index_android">
+							<a href="https://dl.ovosec.com/ovosec-1.0.54-android-universal.apk" class="btn btn-primary btn-lg" id="index_android">
 								<i class="ti-android"></i>
 								Android
 							</a>
 						</li>
 						<li class="list-inline-item">
-							<a href="#" class="btn btn-primary btn-lg" id="index_window">
+							<a href="https://dl.ovosec.com/ovosec-1.0.54-windows-portable-x64.exe" class="btn btn-primary btn-lg" id="index_window">
 								<i class="ti-microsoft-alt"></i>
 								Windows
 							</a>
 						</li>
 						<li class="list-inline-item">
-							<a href="#" class="btn btn-primary btn-lg" id="index_mac">
+							<a href="https://dl.ovosec.com/ovosec-1.0.54-macos-x86_64.dmg" class="btn btn-primary btn-lg" id="index_mac">
 								<i class="ti-apple"></i>
 								Mac
 							</a>
 						</li>
 						<li class="list-inline-item">
-							<a href="#" class="btn btn-primary btn-lg" id="index_linux">
+							<a href="https://dl.ovosec.com/ovosec-1.0.10-linux-x86_64.AppImage?v=c6bfadc" class="btn btn-primary btn-lg" id="index_linux">
 								<i class="ti-linux"></i>
 								Linux
 							</a>
@@ -691,6 +723,7 @@
 			});
 		}
 	</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ab63f1145b1c486ea8bd418c7561e1f9","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 
 </html>

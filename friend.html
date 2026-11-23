@@ -35,6 +35,38 @@
   <link href="css/style.css" rel="stylesheet">
   <link rel="stylesheet" href="plugins/sweetalert2/sweetalert2.min.css">
 
+  <style id="ovosec-nav-overflow-fix">
+@media (min-width: 992px) {
+  .main-nav > .container {
+    max-width: min(1320px, 96vw) !important;
+  }
+  .main-nav .navbar-nav {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    row-gap: 4px !important;
+  }
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    font-size: 13px !important;
+  }
+  .main-nav .navbar-nav .btn {
+    white-space: nowrap !important;
+    font-size: 12.5px !important;
+    padding: 6px 12px !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+    font-size: 12px !important;
+  }
+  .main-nav .navbar-brand img {
+    max-height: 32px !important;
+  }
+}
+</style>
 </head>
 
 <body class="body-wrapper" data-spy="scroll" data-target=".privacy-nav">
@@ -84,7 +116,7 @@
 						<a class="btn btn-secondary btn-sm multi-language mr-2 mt-2 mt-lg-0" data-toggle="modal" data-target="#allModalCenter" href="#"><i class="ti-world"></i> English</a>
 					</li>
 					<li class="nav-item">
-						<a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="#" id="nav_loginWebSize"><i class="ti-user"></i> LOGIN / REGISTER</a>
+						<a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="https://shop.ovobese.com/lzgnb/#/login" id="nav_loginWebSize"><i class="ti-user"></i> LOGIN / REGISTER</a>
 					</li>
 				</ul>
 
@@ -232,7 +264,7 @@
 						<h6>Support & Help</h6>
 						<!-- links -->
 						<ul>
-							<li><a href="#" id="footer_helpWebSize">FAQs</a></li>
+							<li><a href="help/help.html" id="footer_helpWebSize">FAQs</a></li>
 							<li><a href="support.html">Contact Support</a></li>
 
 						</ul>
@@ -309,6 +341,7 @@
   <script src="plugins/sweetalert2/sweetalert2.all.min.js"></script>
   <script src="js/script.js"></script>
   <script src="js/animation-observer.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ab63f1145b1c486ea8bd418c7561e1f9","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 
 </html>

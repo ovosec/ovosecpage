@@ -5123,3 +5123,36 @@ body[data-aos-delay="600"] [data-aos].aos-animate {
 @media (max-width: 575px) {
   .download-picker-menu { left: 0; max-width: calc(100vw - 32px); min-width: 270px; transform: none; }
 }
+
+/* Responsive Navbar Overflow Prevention */
+
+@media (min-width: 992px) {
+  .main-nav > .container {
+    max-width: min(1320px, 96vw) !important;
+  }
+  .main-nav .navbar-nav {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    row-gap: 4px !important;
+  }
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    font-size: 13px !important;
+  }
+  .main-nav .navbar-nav .btn {
+    white-space: nowrap !important;
+    font-size: 12.5px !important;
+    padding: 6px 12px !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+    font-size: 12px !important;
+  }
+  .main-nav .navbar-brand img {
+    max-height: 32px !important;
+  }
+}

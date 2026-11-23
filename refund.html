@@ -32,6 +32,38 @@
   <!-- CUSTOM CSS -->
   <link href="css/style.css" rel="stylesheet">
 
+  <style id="ovosec-nav-overflow-fix">
+@media (min-width: 992px) {
+  .main-nav > .container {
+    max-width: min(1320px, 96vw) !important;
+  }
+  .main-nav .navbar-nav {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    row-gap: 4px !important;
+  }
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    font-size: 13px !important;
+  }
+  .main-nav .navbar-nav .btn {
+    white-space: nowrap !important;
+    font-size: 12.5px !important;
+    padding: 6px 12px !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+    font-size: 12px !important;
+  }
+  .main-nav .navbar-brand img {
+    max-height: 32px !important;
+  }
+}
+</style>
 </head>
 
 <body class="body-wrapper" data-spy="scroll" data-target=".privacy-nav">
@@ -82,7 +114,7 @@
 						<a class="btn btn-secondary btn-sm multi-language mr-2 mt-2 mt-lg-0" data-toggle="modal" data-target="#allModalCenter" href="#"><i class="ti-world"></i> English</a>
 					</li>
 					<li class="nav-item">
-						<a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="#" id="nav_loginWebSize"><i class="ti-user"></i> LOGIN / REGISTER</a>
+						<a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="https://shop.ovobese.com/lzgnb/#/login" id="nav_loginWebSize"><i class="ti-user"></i> LOGIN / REGISTER</a>
 					</li>
 				</ul>
 
@@ -158,7 +190,7 @@
 						<div class="policy-details">
 							<p>Due to the nature of digital virtual services, a full refund can be requested within 7 days of purchase, provided that the data usage does not exceed 2GB. Once data consumption exceeds 2GB, or the 7-day period expires, no refunds will be issued.</p>
 							<p>
-								All refund requests must be submitted to our support team at <strong>support@ovosec.com</strong> with your order number and registered email address. Approved refunds will be processed and credited back to your original payment method within 3-5 business days.
+								All refund requests must be submitted to our support team at <strong><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="dfacaaafafb0adab9fb0a9b0acbabcf1bcb0b2">[email&#160;protected]</a></strong> with your order number and registered email address. Approved refunds will be processed and credited back to your original payment method within 3-5 business days.
 							</p>
 						</div>
 					</div>
@@ -183,7 +215,7 @@
 							<h3>Billing Disputes & Financial Contact</h3>
 						</div>
 						<div class="policy-details">
-							<p>All formal refund requests, billing inquiries, and subscription cancellations are processed exclusively by our parent operating entity, OVO Cybertech Sdn. Bhd. (Registration No: 202501033275). For billing disputes or reimbursement inquiries under our strict 7-day threshold, please contact our financial desk at support@ovosec.com before engaging with external banking clearing houses.</p>
+							<p>All formal refund requests, billing inquiries, and subscription cancellations are processed exclusively by our parent operating entity, OVO Cybertech Sdn. Bhd. (Registration No: 202501033275, located at Suite 33-01, 33rd Floor, Menara Keck Seng, 203 Jalan Bukit Bintang, 55100 Kuala Lumpur, Malaysia). For billing disputes or reimbursement inquiries under our strict 7-day threshold, please contact our financial desk at <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c2b1b7b2b2adb0b682adb4adb1a7a1eca1adaf">[email&#160;protected]</a> before engaging with external banking clearing houses.</p>
 						</div>
 					</div>
 				</div>
@@ -220,7 +252,7 @@
             <h6>Support & Help</h6>
             <!-- links -->
             <ul>
-              <li><a href="#" id="footer_helpWebSize">FAQs</a></li>
+              <li><a href="help/help.html" id="footer_helpWebSize">FAQs</a></li>
               <li><a href="support.html">Contact Support</a></li>
 
             </ul>
@@ -271,7 +303,8 @@
     </div>
   </div>
   <div class="text-center bg-dark py-4">
-    <p class="text-sm text-gray-500 mb-0">&copy; 2026 OVOSEC. All rights reserved.</p>
+    <p class="text-sm text-gray-500 mb-1">&copy; 2026 OVOSEC. All rights reserved.</p>
+			<p class="text-xs text-gray-500 mb-0" style="font-size: 0.78rem; opacity: 0.8;">Operated by OVO Cybertech Sdn. Bhd. (Registration No: 202501033275), Suite 33-01, 33rd Floor, Menara Keck Seng, 203 Jalan Bukit Bintang, 55100 Kuala Lumpur, Malaysia.</p>
   </div>
 </footer>
 
@@ -281,7 +314,7 @@
   </div>
 
   <!-- JAVASCRIPTS -->
-  <script src="plugins/jquery/jquery.min.js"></script>
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="plugins/jquery/jquery.min.js"></script>
   <script src="plugins/bootstrap/bootstrap.min.js"></script>
   <script src="plugins/slick/slick.min.js"></script>
   <script src="plugins/fancybox/jquery.fancybox.min.js"></script>
@@ -291,6 +324,7 @@
   <script src="js/translate.js"></script>
   <script src="js/script.js"></script>
   <script src="js/animation-observer.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ab63f1145b1c486ea8bd418c7561e1f9","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
 

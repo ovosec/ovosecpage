@@ -51,10 +51,14 @@ function remoteInit() {
   xhr.open('GET', baseUrl + '/master/settingAll', true);
   xhr.onload = function () {
     if (this.status === 200) {
-      console.log("qingqiu",this.responseText)
-      localStorage.setItem("settingTime", Date.now());
-      localStorage.setItem("settingAll", this.responseText)
-      requestIntit(JSON.parse(this.responseText))
+      try {
+        var parsed = JSON.parse(this.responseText);
+        if (Array.isArray(parsed)) {
+          localStorage.setItem("settingTime", Date.now());
+          localStorage.setItem("settingAll", this.responseText);
+          requestIntit(parsed);
+        }
+      } catch (_) {}
     }
   };
   xhr.send();
@@ -181,7 +185,7 @@ function loadSocialLinks() {
   };
 
   
-  fetch('social.json')
+  fetch('/social.json')
     .then(response => {
       if (!response.ok) {
         throw new Error('Network response was not ok: ' + response.status);

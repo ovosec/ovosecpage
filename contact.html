@@ -41,6 +41,38 @@
             z-index: 1;
         }
     </style>
+  <style id="ovosec-nav-overflow-fix">
+@media (min-width: 992px) {
+  .main-nav > .container {
+    max-width: min(1320px, 96vw) !important;
+  }
+  .main-nav .navbar-nav {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    row-gap: 4px !important;
+  }
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 11px !important;
+    padding-right: 11px !important;
+    font-size: 13px !important;
+  }
+  .main-nav .navbar-nav .btn {
+    white-space: nowrap !important;
+    font-size: 12.5px !important;
+    padding: 6px 12px !important;
+  }
+}
+@media (min-width: 992px) and (max-width: 1200px) {
+  .main-nav .navbar-nav .nav-item .nav-link {
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+    font-size: 12px !important;
+  }
+  .main-nav .navbar-brand img {
+    max-height: 32px !important;
+  }
+}
+</style>
 </head>
 
 <body class="body-wrapper" data-spy="scroll" data-target=".privacy-nav">
@@ -90,7 +122,7 @@
                             data-target="#allModalCenter" href="#"><i class="ti-world"></i> English</a>
                     </li>
                     <li class="nav-item">
-                        <a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="#" id="nav_loginWebSize"><i
+                        <a class="btn btn-primary btn-sm user-sign mt-2 mt-lg-0" href="https://shop.ovobese.com/lzgnb/#/login" id="nav_loginWebSize"><i
                                 class="ti-user"></i> LOGIN / REGISTER</a>
                     </li>
                 </ul>
@@ -161,7 +193,7 @@
                         <div class="contact-card-info">
                             <h4>Email Address</h4>
                             <p style="font-weight: 600; color: #4f46e5 !important; font-size: 1.1rem;">
-                                support@ovosec.com</p>
+                                <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="e695939696899492a6899089958385c885898b">[email&#160;protected]</a></p>
                         </div>
                     </div>
                     <!-- Card 2: Office -->
@@ -261,7 +293,7 @@
                         <div class="block-2">
                             <h6>Support & Help</h6>
                             <ul>
-                                <li><a href="#" id="footer_helpWebSize">FAQs</a></li>
+                                <li><a href="help/help.html" id="footer_helpWebSize">FAQs</a></li>
                                 <li><a href="support.html">Contact Support</a></li>
 
                             </ul>
@@ -306,7 +338,8 @@
             </div>
         </div>
         <div class="text-center bg-dark py-4">
-            <p class="text-sm text-gray-500 mb-0">&copy; 2026 OVOSEC. All rights reserved.</p>
+            <p class="text-sm text-gray-500 mb-1">&copy; 2026 OVOSEC. All rights reserved.</p>
+			<p class="text-xs text-gray-500 mb-0" style="font-size: 0.78rem; opacity: 0.8;">Operated by OVO Cybertech Sdn. Bhd. (Registration No: 202501033275), Suite 33-01, 33rd Floor, Menara Keck Seng, 203 Jalan Bukit Bintang, 55100 Kuala Lumpur, Malaysia.</p>
         </div>
     </footer>
 
@@ -314,7 +347,7 @@
         <i class="ti-angle-up"></i>
     </div>
 
-    <script src="plugins/jquery/jquery.min.js"></script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="plugins/jquery/jquery.min.js"></script>
     <script src="plugins/bootstrap/bootstrap.min.js"></script>
     <script src="plugins/slick/slick.min.js"></script>
     <script src="plugins/fancybox/jquery.fancybox.min.js"></script>
@@ -344,6 +377,7 @@
     <script src="js/translate.js"></script>
     <script src="js/script.js"></script>
 
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ab63f1145b1c486ea8bd418c7561e1f9","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 
 </html>
